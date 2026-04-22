@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSuite – Security Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L4 6V12C4 16.4183 7.58172 20 12 20C16.4183 20 20 16.4183 20 12V6L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="logo-text">CyberSuite</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-section="dashboard">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" data-section="password">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 11V7C7 4.23858 9.23858 2 12 2C14.7614 2 17 4.23858 17 7V11" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="12" cy="16" r="1" fill="currentColor"/>
+                    </svg>
+                    <span>Password Analyzer</span>
+                </a>
+                <a href="#" class="nav-item" data-section="phishing">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>Phishing Detector</span>
+                </a>
+                <a href="#" class="nav-item" data-section="breach">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 10H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M10 7V13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>Breach Checker</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M4 20C4 16.6863 7.58172 14 12 14C16.4183 14 20 16.6863 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="user-name">Guest User</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Dashboard Overview Section -->
+            <section id="dashboard" class="section active">
+                <header class="section-header">
+                    <h1>Security Dashboard</h1>
+                    <p class="section-subtitle">Overview of your security tools</p>
+                </header>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-card" data-navigate="password">
+                        <div class="card-icon password-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M7 11V7C7 4.23858 9.23858 2 12 2C14.7614 2 17 4.23858 17 7V11" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <h3>Password Analyzer</h3>
+                            <p>Evaluate password strength and get recommendations</p>
+                        </div>
+                        <div class="card-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card" data-navigate="phishing">
+                        <div class="card-icon phishing-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <h3>Phishing Detector</h3>
+                            <p>Analyze URLs for potential phishing threats</p>
+                        </div>
+                        <div class="card-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card" data-navigate="breach">
+                        <div class="card-icon breach-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <h3>Breach Checker</h3>
+                            <p>Check if your email has been compromised</p>
+                        </div>
+                        <div class="card-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h2>Quick Stats</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-value" id="stat-passwords">0</div>
+                            <div class="stat-label">Passwords Analyzed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="stat-urls">0</div>
+                            <div class="stat-label">URLs Scanned</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="stat-breaches">0</div>
+                            <div class="stat-label">Breaches Detected</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="stat-risk">--</div>
+                            <div class="stat-label">Overall Risk</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Password Analyzer Section -->
+            <section id="password" class="section">
+                <header class="section-header">
+                    <h1>Password Analyzer</h1>
+                    <p class="section-subtitle">Evaluate your password strength</p>
+                </header>
+
+                <div class="tool-container">
+                    <div class="input-card">
+                        <div class="input-group">
+                            <label for="password-input">Enter Password</label>
+                            <div class="password-input-wrapper">
+                                <input type="password" id="password-input" placeholder="Type your password..." autocomplete="off">
+                                <button type="button" class="toggle-visibility" id="toggle-password">
+                                    <svg class="eye-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z" stroke="currentColor" stroke-width="2"/>
+                                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="strength-meter">
+                            <div class="meter-bar">
+                                <div class="meter-fill" id="strength-fill"></div>
+                            </div>
+                            <div class="meter-label" id="strength-label">Enter a password</div>
+                        </div>
+
+                        <div class="password-requirements" id="requirements">
+                            <h4>Password Requirements</h4>
+                            <ul>
+                                <li id="req-length" class="requirement">
+                                    <span class="req-icon">○</span>
+                                    <span>At least 8 characters</span>
+                                </li>
+                                <li id="req-upper" class="requirement">
+                                    <span class="req-icon">○</span>
+                                    <span>Contains uppercase letter</span>
+                                </li>
+                                <li id="req-lower" class="requirement">
+                                    <span class="req-icon">○</span>
+                                    <span>Contains lowercase letter</span>
+                                </li>
+                                <li id="req-number" class="requirement">
+                                    <span class="req-icon">○</span>
+                                    <span>Contains number</span>
+                                </li>
+                                <li id="req-special" class="requirement">
+                                    <span class="req-icon">○</span>
+                                    <span>Contains special character</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>Analysis Results</h3>
+                        <div id="password-results">
+                            <div class="result-placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M7 11V7C7 4.23858 9.23858 2 12 2C14.7614 2 17 4.23858 17 7V11" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                                <p>Start typing to analyze your password</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Phishing Detector Section -->
+            <section id="phishing" class="section">
+                <header class="section-header">
+                    <h1>Phishing Detector</h1>
+                    <p class="section-subtitle">Analyze URLs for potential threats</p>
+                </header>
+
+                <div class="tool-container">
+                    <div class="input-card">
+                        <div class="input-group">
+                            <label for="url-input">Enter URL</label>
+                            <div class="url-input-wrapper">
+                                <input type="text" id="url-input" placeholder="https://example.com" autocomplete="off">
+                                <button type="button" class="analyze-btn" id="analyze-url-btn">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    Analyze
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="url-checklist">
+                            <h4>What We Check</h4>
+                            <ul>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>HTTPS encryption status</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>Suspicious domain patterns</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>URL length analysis</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>IP address detection</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>Known phishing keywords</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>Analysis Results</h3>
+                        <div id="phishing-results">
+                            <div class="result-placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                <p>Enter a URL and click Analyze</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Breach Checker Section -->
+            <section id="breach" class="section">
+                <header class="section-header">
+                    <h1>Breach Checker</h1>
+                    <p class="section-subtitle">Check if your email has been compromised</p>
+                </header>
+
+                <div class="tool-container">
+                    <div class="input-card">
+                        <div class="input-group">
+                            <label for="email-input">Enter Email Address</label>
+                            <div class="email-input-wrapper">
+                                <input type="email" id="email-input" placeholder="your@email.com" autocomplete="off">
+                                <button type="button" class="analyze-btn" id="check-breach-btn">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    Check
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="breach-info">
+                            <h4>How It Works</h4>
+                            <p>This tool simulates breach detection by checking your email against known breach patterns. In a production environment, this would connect to real breach databases.</p>
+                            <ul>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>Simulated breach database check</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>Risk level assessment</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>Security recommendations</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>Check Results</h3>
+                        <div id="breach-results">
+                            <div class="result-placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                                <p>Enter an email address to check</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
